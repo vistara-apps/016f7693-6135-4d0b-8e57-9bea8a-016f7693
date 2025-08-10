@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa",
+    "subtitle": "Built with Zara",
+    "description": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa is a Base Mini App built with Zara.",
+    "iconUrl": "$NEXT_PUBLIC_URL/logo.png",
+    "homeUrl": "https://016f7693-6135-4d0b-8e57-9bea8ad2d1aa.vistara.dev",
+    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "tagline": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa",
+    "screenshotUrls": [
+      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
+      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "mini app",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://016f7693-6135-4d0b-8e57-9bea8ad2d1aa.vistara.dev/api/webhook"
+  }
+}

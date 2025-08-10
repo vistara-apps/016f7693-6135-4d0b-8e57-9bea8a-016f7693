@@ -1,0 +1,60 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: hsl(45 93% 50%);
+  --accent: hsl(330 85% 64%);
+  --background: hsl(50 10% 5%);
+  --surface: hsl(50 8% 10%);
+  --foreground: hsl(50 20% 90%);
+  --muted: hsl(50 10% 60%);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 100px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 20px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 384px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-all duration-150 ease-out;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-background hover:opacity-90 active:scale-95;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-background hover:opacity-90 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-foreground hover:bg-surface active:scale-95;
+  }
+
+  .card {
+    @apply bg-surface rounded-md p-4 shadow-card border border-surface;
+  }
+}

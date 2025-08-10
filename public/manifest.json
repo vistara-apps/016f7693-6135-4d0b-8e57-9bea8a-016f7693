@@ -1,0 +1,14 @@
+{
+  "name": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa",
+  "description": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://016f7693-6135-4d0b-8e57-9bea8ad2d1aa.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa",
+      "description": "016f7693 6135 4d0b 8e57 9bea8ad2d1aa is a Base Mini App built with Zara.",
+      "url": "https://016f7693-6135-4d0b-8e57-9bea8ad2d1aa.vistara.dev",
+      "icon": "$NEXT_PUBLIC_URL/logo.png"
+    }
+  }
+}
